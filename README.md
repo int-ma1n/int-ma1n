@@ -7,7 +7,7 @@
         <td style="width: 50%; text-align: center; border: none">
             <picture>
                 <source
-                    srcset="https://github-readme-stats.vercel.app/api?username=int-ma1n&show_icons=true&theme=tokyonight&include_all_commits=true&rank_icon=github&hide_border=true"
+                    srcset="https://github-readme-stats.vercel.app/api?username=int-ma1n&show_icons=true&theme=tokyonight&rank_icon=github&hide_border=true"
                     media="(prefers-color-scheme: dark)"
                 />
                 <source
